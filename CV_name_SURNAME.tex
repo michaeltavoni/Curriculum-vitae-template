@@ -1,4 +1,68 @@
-% \documentclass[B]{class/cvTemplate}
-% \begin{document}
-% \input{versions/template.tex}
-% \end{document}
+\documentclass[a4paper, twoside]{class/cvTemplate}
+\usepackage{lipsum}
+
+\setimage{images/profile.jpeg}
+
+\begin{document}
+\begin{header}{Jim Halpert}
+    \birthday{October 1, 1978}
+    \adress{Scranton, PA, United States}
+    \phone{(+1) 570 555 0198}
+    \mail{jim.halpert@example.com}
+    \linkedin{linkedin.com/in/jim-halpert}
+\end{header}
+\begin{cvsection}{Professional Objective}
+    Motivated sales professional with extensive experience in client relationship management, 
+    account development, and team leadership. Strong ability to balance strategic thinking 
+    with hands-on execution, seeking to contribute to dynamic commercial environments.
+\end{cvsection}
+\begin{cvsection}{Work Experience}
+    \element{2013 – \textit{present}}{
+        \titlem{Co-founder \& Chief Marketing Officer}
+        \subtitle{Athlead / Athleap (Sports Marketing Startup)}
+        \generic{\texttt{LOCATION}: Philadelphia, PA}
+        \generic{\texttt{KEY RESPONSIBILITIES}: Marketing strategy, business development, 
+        investor relations}
+    }
+    \element{2012 – 2013}{
+        \titlem{Assistant Regional Manager (unofficial)}
+        \subtitle{Dunder Mifflin Paper Company – Scranton Branch}
+        \generic{\texttt{LOCATION}: Scranton, PA}
+        \generic{\texttt{KEY RESPONSIBILITIES}: Team coordination, performance reporting, 
+        operational support}
+    }
+    \element{2001 – 2012}{
+        \titlem{Sales Representative}
+        \subtitle{Dunder Mifflin Paper Company – Scranton Branch}
+        \generic{\texttt{LOCATION}: Scranton, PA}
+        \generic{\texttt{KEY RESPONSIBILITIES}: Client acquisition, account management, negotiation, 
+        sales forecasting}
+    }    
+\end{cvsection}
+\begin{cvsection}{Education}
+    \element{1996 – 2000}{
+        \titlem{Bachelor of Business Administration}
+        \subtitle{The Pennsylvania State University}
+        \generic{\texttt{LOCATION}: State College, PA, United States}
+        \generic{\texttt{RELEVANT COURSEWORK}: Marketing Management, Organizational Behavior, Statistics}
+    }
+\end{cvsection}
+\begin{cvsection}{Certifications}
+    \elementbis{Sales Leadership Development Program}{Dunder Mifflin Corporate • 2010}
+    \elementbis{Strategic Negotiation Certificate}{Wharton School of Business • 2015}
+\end{cvsection}
+\begin{cvsection}{Skills}
+    \elementtris{Technical}{CRM systems (Salesforce), Microsoft Office, Google Workspace, basic SQL}
+    \elementtris{Communication}{Public speaking, negotiation, interpersonal communication}
+    \elementtris{Languages}{English (native), Italian (basic)}
+\end{cvsection}
+\begin{interessi}{Interests}
+    \item Basketball and team sports
+    \item Photography and amateur filmmaking
+    \item Sports marketing
+    \item Volunteering at community sports events
+\end{interessi}
+\privacy
+\signature{images/signature.png}
+\end{document}
+
