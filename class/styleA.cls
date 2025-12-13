@@ -25,6 +25,22 @@
 
 }
 
+\newenvironment{bulletpoint}
+  {\begin{list}{\labelitemi}
+    {
+     \setlength{\topsep}{0pt}
+     \setlength{\parsep}{1.5pt}
+     \setlength{\parskip}{0pt}
+     \setlength{\labelwidth}{0.8em}  
+     \setlength{\labelsep}{0.4em}    
+     \setlength{\leftmargin}{1.2em}  
+     \setlength{\rightmargin}{0pt}
+     \setlength{\itemsep}{1pt}
+     \setlength{\itemindent}{0pt}
+     \setlength{\listparindent}{0pt}
+    }}
+  {\end{list}}
+
 \newenvironment{header}[1]{
     \newcommand{\birthday}[1]{
         \begin{tabular}{p{4mm}l}
@@ -62,7 +78,7 @@
 }{
     \end{minipage}
     \begin{minipage}[t]{0.2\textwidth}
-        \vspace{0pt}
+        \vspace*{-\baselineskip}
         \ifimage
             \setlength{\fboxrule}{0.78pt}
             % \fbox{\includegraphics[width=\linewidth]{\image}}
@@ -75,18 +91,19 @@
 
 \newcommand{\titlem}[1]{\textbf{#1}}
 \newcommand{\subtitle}[1]{#1}
-\newcommand{\generic}[1]{\\
+\newcommand{\generic}[1]{
+    
     \vspace{3pt}
     #1
     }
 
 \newcommand{\element}[2]{
-    \begin{minipage}[t]{0.2\linewidth}
+    \begin{minipage}[t]{0.18\linewidth}
         \begin{center}
             #1
         \end{center}
     \end{minipage}
-    \begin{minipage}[t]{0.78\linewidth}
+    \begin{minipage}[t]{0.80\linewidth}
         \begin{flushleft}
             #2
         \end{flushleft}
@@ -130,6 +147,7 @@
 }
 
 \newcommand{\signature}[1]{
+    \vfill
     \begin{flushright}
         \begin{minipage}{0.2\textwidth}
             \includegraphics[width=\linewidth]{#1}
